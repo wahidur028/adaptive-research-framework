@@ -1,0 +1,39 @@
+name: Bug report
+description: Report an ARF workflow problem with synthetic data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "For possible security or privacy issues, stop here and follow SECURITY.md. Keep real studies, provider logs and credentials out of this form."
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include ARF version, OS, architecture, Python, browser, model mode and provider CLI version where relevant. Omit account identifiers.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps on a disposable study
+      description: Give numbered actions, expected behavior, observed behavior and how often this happens.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and neighboring workflows
+      description: Explain what is blocked and which existing data or actions must remain unchanged.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Acceptance checks
+      description: Give each check an ID. The maintainer assigns the writer and independent reviewer.
+      placeholder: |
+        A1 Reproduce the failure with a small synthetic fixture.
+        A2 Verify the correction and an adjacent workflow.
+        A3 Reopen the study and confirm saved work is intact.
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+# Reference direct test dependencies from the prior Linux environment.
+pytest==9.2.0
+ruff==0.17.6
+mypy==2.4.1
+playwright==1.62.0
+reportlab==4.4.9
+scikit-learn==1.8.0
+mlflow==3.18.0

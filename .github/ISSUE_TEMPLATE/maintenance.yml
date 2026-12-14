@@ -1,0 +1,32 @@
+name: Change or release check
+description: Specify a feature, maintenance task or platform acceptance check.
+title: "[Change] "
+body:
+  - type: markdown
+    attributes:
+      value: "Keep sensitive details private under SECURITY.md. This ticket does not authorize deployment, real model tests or access to production."
+  - type: textarea
+    id: scope
+    attributes:
+      label: Goal and exclusions
+      description: State who benefits, what must change and which existing workflows must stay intact.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Numbered acceptance criteria
+      description: Include evidence needed for each platform, compatibility, data preservation, failure behavior and recovery.
+      placeholder: |
+        A1 Confirm a fresh installation can open Settings.
+        A2 Reopen a synthetic study with an unfinished task.
+        A3 Verify the previous version can be restored with its matching backup.
+    validations:
+      required: true
+  - type: textarea
+    id: ownership
+    attributes:
+      label: Ownership and dependencies
+      description: List the proposed writer, independent reviewer, decision owner and any outstanding approvals. Use unassigned where necessary.
+    validations:
+      required: true
