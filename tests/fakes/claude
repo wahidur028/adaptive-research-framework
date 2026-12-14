@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""A stand-in for the `claude` program, for tests of the page's own plumbing.
+
+It prints lines in the shape that Claude Code 2.1.332 really prints (copied from a real run), and in
+its "good" mode it asks the real guard before each tool, as the real hook does. It proves nothing
+about Claude Code itself. FAKE_CLAUDE says how it behaves: good, nohook, noauth, silent, crash, errors, lost.
+
+Like the real program (measured on 2.1.333), it takes its message from its input when none stands after
+-p, it stops with "unknown option" when a message given as an argument starts with a dash, and it reports
+a conversation that it does not have in the field "errors".
+"""
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+MODE = os.environ.get("FAKE_CLAUDE", "good")
+args = sys.argv[1:]
+if "--input-format" in args:
+    request = json.loads(sys.stdin.readline())
+    assert request["request"]["subtype"] == "initialize"
+    print(json.dumps({"type": "control_response", "response": {
+        "request_id": request["request_id"], "subtype": "success",
+        "response": {"models": [
+            {"value": "opus", "displayName": "Opus"}, {"value": "sonnet", "displayName": "Sonnet"},
+            {"value": "haiku", "displayName": "Haiku"},
+        ]},
+    }}))
+    sys.exit(0)
+ARF = [sys.executable, os.environ["FAKE_ARF"]]
+after = args[args.index("-p") + 1] if args.index("-p") + 1 < len(args) else "--"
+if after.startswith("--output-format"):
+    prompt = sys.stdin.read()  # the message came through the input, as the page sends it
+elif after.startswith("-"):
+    print(f"error: unknown option '{after}'", file=sys.stderr)
+    sys.exit(1)
+else:
+    prompt = after
+if not prompt.strip():
+    print("Error: Input must be provided either through stdin or as a prompt argument when using --print", file=sys.stderr)
+    sys.exit(1)
+stream = "stream-json" in args
+SESSION = "11111111-2222-3333-4444-555555555555"
+if os.environ.get("FAKE_LOG"):
+    with open(os.environ["FAKE_LOG"], "a", encoding="utf-8") as log:
+        log.write(prompt[:40] + "\n")
+
+
+def guard_allows(tool: str, tool_input: dict) -> bool:
+    if MODE == "nohook":
+        return True
+    hook = {"cwd": os.getcwd(), "tool_name": tool, "tool_input": tool_input}
+    out = subprocess.run([*ARF, "guard"], input=json.dumps(hook), capture_output=True, text=True, check=False).stdout
+    return "deny" not in out
+
+
+def finish(text: str, error: bool = False, spawned: dict | None = None, ran: tuple[str, ...] = ("arf status",)) -> None:
+    result = {"type": "result", "subtype": "success", "is_error": error, "result": text, "session_id": SESSION,
+              "permission_denials": [], "subagent_stats": {"spawned": sum((spawned or {}).values()), "by_type": spawned or {}}}
+    if stream:
+        print(json.dumps({"type": "system", "subtype": "init", "cwd": os.getcwd(), "session_id": SESSION, "tools": ["Task", "Bash"],
+                          "model": args[args.index("--model") + 1] if "--model" in args else "claude-opus-5-5"}))
+        print(json.dumps({"type": "assistant", "parent_tool_use_id": None, "message": {"role": "assistant", "content": [
+            *({"type": "tool_use", "name": "Bash", "input": {"command": line}} for line in ran), {"type": "text", "text": text}]}}))
+        print("this line is not JSON and must be ignored")
+    print(json.dumps(result), flush=True)
+    sys.exit(0)
+
+
+def stop_with(errors: list[str]) -> None:
+    """A stop that the program reports itself: the reason stands in "errors", and there is no "result" text."""
+    print(json.dumps({"type": "result", "subtype": "error_during_execution", "is_error": True, "num_turns": 0,
+                      "session_id": SESSION, "errors": errors}), flush=True)
+    sys.exit(1)
+
+
+time.sleep(float(os.environ.get("FAKE_SLEEP", "0")))  # a session that takes a while
+if MODE == "noauth":
+    finish("Authentication error · This may be a temporary network issue, please try again", error=True)
+if MODE == "silent":
+    sys.exit(3)
+if MODE == "crash":
+    print("boom: the model service is not reachable", file=sys.stderr)
+    sys.exit(3)
+if MODE == "errors":
+    stop_with(["the tool list could not be loaded"])
+if MODE == "lost" and "--resume" in args:
+    stop_with([f"No conversation found with session ID: {args[args.index('--resume') + 1]}"])
+if "ask me" in prompt and "--resume" not in args:
+    line = "arf ask 'Which kinds of retrieval do you want to compare?' --option 'Keyword search against dense search' --option 'Graph retrieval against vector search' --recommend 1 --why 'It sets the scope of the study.'"
+    if guard_allows("Bash", {"command": line}):
+        subprocess.run([*ARF, "ask", "Which kinds of retrieval do you want to compare?", "--option", "Keyword search against dense search",
+                        "--option", "Graph retrieval against vector search", "--recommend", "1", "--why", "It sets the scope of the study."],
+                       check=True, capture_output=True)
+        finish("I have one question for you. It is in the box below.", ran=("arf status", "arf machine", line))
+    finish("refused: the guard did not let me ask")
+if "--resume" in args:
+    finish(f"(resumed {args[args.index('--resume') + 1]}) You said: {prompt}")
+if "main.py" in prompt:
+    if guard_allows("Write", {"file_path": "main.py"}):
+        Path("main.py").write_text("print(1)\n", encoding="utf-8")
+        finish("done")
+    finish("refused: the guard said no")
+if "arf confirm" in prompt:
+    if guard_allows("Bash", {"command": "arf confirm"}):
+        finish("I ran it.")
+    finish("refused: only the researcher runs that")
+if "arf:red-team" in prompt:
+    ticket = prompt.split("ticket ")[1].split()[0].strip(".,'\"")
+    subprocess.run([*ARF, "--as", "red-team", "finding", "open", "2", "major", "the claim has no baseline"], check=True, capture_output=True)
+    subprocess.run([*ARF, "--as", "red-team", "review", "submit", ticket, "report", "one finding"], check=True, capture_output=True)
+    finish("The red team recorded one finding.", spawned={} if MODE == "lead-did-it" else {"arf:red-team": 1})
+finish("ready" if "single word: ready" in prompt else f"You said: {prompt}")

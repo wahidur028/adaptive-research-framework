@@ -1,0 +1,194 @@
+{
+  "sources": [
+    {
+      "id": "orchestra",
+      "title": "Orchestra Research AI Research Skills",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "revision": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "licence": "MIT",
+      "licence_file": "LICENSE",
+      "kind": "github"
+    },
+    {
+      "id": "firecrawl",
+      "title": "Firecrawl research skills fork",
+      "url": "https://github.com/firecrawl/AI-research-SKILLs",
+      "repo": "firecrawl/AI-research-SKILLs",
+      "revision": "7cfa204ffb6db2ded22376eaf25f3072f3b02f96",
+      "licence": "MIT",
+      "licence_file": "LICENSE",
+      "kind": "github"
+    },
+    {
+      "id": "nvidia",
+      "title": "NVIDIA Agent Skills",
+      "url": "https://github.com/NVIDIA/skills",
+      "repo": "NVIDIA/skills",
+      "revision": "4c28452d0f686e185de5d2fd0d445ab85308a380",
+      "licence": "CC BY 4.0 for documentation",
+      "licence_file": "LICENSE-CC-BY-4.0",
+      "kind": "github"
+    },
+    {
+      "id": "kalaris",
+      "title": "Kalaris Labs Research Agent Skills",
+      "url": "https://github.com/KalarisLabs/research-agent-skills",
+      "repo": "KalarisLabs/research-agent-skills",
+      "revision": "28c7166961126d29363471e29d3bec9008997724",
+      "licence": "MIT with upstream notices",
+      "licence_file": "LICENSE",
+      "kind": "github"
+    },
+    {
+      "id": "qcmuu",
+      "title": "qcmuu AI Research Skills",
+      "url": "https://github.com/qcmuu/AI-Research-Skills",
+      "repo": "qcmuu/AI-Research-Skills",
+      "revision": "7678a703ba53765e43525bbbe919ccfa053b889a",
+      "licence": "MIT",
+      "licence_file": "LICENSE",
+      "kind": "github"
+    },
+    {
+      "id": "wenyu",
+      "title": "Wenyu Chiou AI Research Skills",
+      "url": "https://github.com/WenyuChiou/ai-research-skills",
+      "repo": "WenyuChiou/ai-research-skills",
+      "revision": "5e82d59247de665b322a4b5b9c9fc8e8d90c2c51",
+      "licence": "MIT",
+      "licence_file": "LICENSE",
+      "kind": "github"
+    },
+    {
+      "id": "hugging-face-article",
+      "title": "Hugging Face article by Amber Liu and Zechen Zhang",
+      "url": "https://huggingface.co/blog/AmberLJC/ai-research-engineering-skills",
+      "kind": "reference",
+      "note": "This article points to the Orchestra Research repository."
+    },
+    {
+      "id": "skillsmp",
+      "title": "SkillsMP directory",
+      "url": "https://skillsmp.com/",
+      "kind": "reference",
+      "note": "Use the directory to discover a candidate. Check the source repository and individual licence before listing a skill."
+    }
+  ],
+  "skills": [
+    {
+      "id": "orchestra-systems-writing",
+      "source": "orchestra",
+      "title": "Systems paper writing",
+      "description": "Plan a systems paper with a clear problem, evaluation, and contribution.",
+      "phases": [
+        "write"
+      ],
+      "entry": "20-ml-paper-writing/systems-paper-writing/SKILL.md",
+      "files": {
+        "20-ml-paper-writing/systems-paper-writing/SKILL.md": "ee31b50b25192efcfcbe3252d7e15d88ec27bbd94817640b0357090f94c0e297",
+        "LICENSE": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00",
+        "20-ml-paper-writing/systems-paper-writing/references/section-blueprints.md": "289bafaef560edfd5e3b98b1eb65902fd4bf4fc289c98f5b83c4b7a13fc4d69b",
+        "20-ml-paper-writing/systems-paper-writing/references/checklist.md": "7ccb78079fb8e9a0bd9f6f024b847338e88f4974536eae2287f2ceb9adadd658"
+      }
+    },
+    {
+      "id": "firecrawl-ml-writing",
+      "source": "firecrawl",
+      "title": "ML conference paper writing",
+      "description": "Consult the fork’s writing and citation guidance when drafting ML papers.",
+      "phases": [
+        "write"
+      ],
+      "entry": "20-ml-paper-writing/SKILL.md",
+      "files": {
+        "20-ml-paper-writing/SKILL.md": "7fa9a57248fc5025ccf408d9ec28329fbaf714f17a4be2b99fedeb57c471bcd9",
+        "LICENSE": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+      }
+    },
+    {
+      "id": "nvidia-rag-analysis",
+      "source": "nvidia",
+      "title": "NVIDIA RAG result analysis",
+      "description": "Read about judging retrieval and generation scores from an existing RAG evaluation.",
+      "phases": [
+        "review",
+        "run"
+      ],
+      "entry": "skills/rag-eval/references/result-analysis.md",
+      "files": {
+        "skills/rag-eval/references/result-analysis.md": "618873c4b1ac6cadcd273139c29725c9be8a7a3e207afd480a8bd1f189645c9e",
+        "LICENSE-CC-BY-4.0": "8aca1bec720ca7a68f5e6a13e61eed6ca21c3925db15620bc39878be250af846"
+      }
+    },
+    {
+      "id": "kalaris-citation-checking",
+      "source": "kalaris",
+      "title": "Citation verification",
+      "description": "Check titles, identifiers, versions, retractions and publisher records.",
+      "phases": [
+        "idea",
+        "review",
+        "write"
+      ],
+      "entry": "skills/citation-verification/SKILL.md",
+      "files": {
+        "skills/citation-verification/SKILL.md": "e029dcb02f733fc56418943bf74318049fd879acb2e9d1ed1383d34a11b7724f",
+        "LICENSE": "0e5b3b9a6a640ba83663fb88313c30e991d5a28dfddef5bf1eebe59e7cbec12d",
+        "THIRD_PARTY_NOTICES.md": "ca9be3083e0a802524a9e40c59eb7c4604eb2cb849399eec4c9763a6df130f05",
+        "LICENSES/MIT-upstream-a.txt": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        "LICENSES/MIT-upstream-b.txt": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+      }
+    },
+    {
+      "id": "kalaris-literature-review",
+      "source": "kalaris",
+      "title": "Literature review methods",
+      "description": "Plan search, screening, extraction and evidence synthesis with ARF’s own sources and limits.",
+      "phases": [
+        "idea",
+        "review"
+      ],
+      "entry": "skills/literature-review/SKILL.md",
+      "files": {
+        "skills/literature-review/SKILL.md": "f17ebe7620cfdf89bb7dd7458156fec732960fc8f52fa7ae9ae3f817c78d81e7",
+        "LICENSE": "0e5b3b9a6a640ba83663fb88313c30e991d5a28dfddef5bf1eebe59e7cbec12d",
+        "THIRD_PARTY_NOTICES.md": "ca9be3083e0a802524a9e40c59eb7c4604eb2cb849399eec4c9763a6df130f05",
+        "LICENSES/MIT-upstream-a.txt": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+        "LICENSES/MIT-upstream-b.txt": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+      }
+    },
+    {
+      "id": "qcmuu-haystack",
+      "source": "qcmuu",
+      "title": "Haystack evaluation reference",
+      "description": "Inspect documented retrieval pipeline and evaluation choices for a planned system.",
+      "phases": [
+        "design",
+        "run"
+      ],
+      "entry": "15-rag/haystack/SKILL.md",
+      "files": {
+        "15-rag/haystack/SKILL.md": "2abde96219042bedb8a10284856e12d8a1d35589fb3c95e207d9b17ffa820554",
+        "LICENSE": "80b5899a9ab121a2d4aae63724f0c11defba7f23da487086932bb9abfb0f2a00"
+      }
+    },
+    {
+      "id": "wenyu-review-example",
+      "source": "wenyu",
+      "title": "Literature review worked example",
+      "description": "Use the report structure to plan a cross-paper synthesis and record missing evidence.",
+      "phases": [
+        "idea",
+        "review",
+        "write"
+      ],
+      "entry": "docs/example-literature-review-deliverable.md",
+      "files": {
+        "docs/example-literature-review-deliverable.md": "cc91e6a9cddb257c9a85aaf595c0fe2a568e81a94a92b879f681ea18fdc1ffee",
+        "LICENSE": "1e034229fd46b8a7748bce109e3bcc078e180bb05e276e513039e2b9a990c637",
+        "docs/accepted-source-verification.md": "ea4f8e45fa5f2d7a8046afeb7480a499e3c886bb9f2d87cae280d8a5663f167f"
+      }
+    }
+  ]
+}

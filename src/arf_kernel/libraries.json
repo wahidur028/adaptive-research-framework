@@ -1,0 +1,405 @@
+{
+ "libraries": [
+  {
+   "name": "kdense",
+   "title": "K-Dense Scientific Agent Skills",
+   "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "licence": "MIT",
+   "restricted": "",
+   "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
+   "skills": {
+    "skills/hypothesis-generation": {
+     "id": "hypothesis-generation",
+     "phases": [
+      "idea"
+     ],
+     "sha256": "5bccec0437d96d61821ec2095e7e32b61e8634cd8c02f11f42da953121e92719"
+    },
+    "skills/scientific-brainstorming": {
+     "id": "scientific-brainstorming",
+     "phases": [
+      "idea"
+     ],
+     "sha256": "06f73b71556356a7f488c369b9445d7943543a3f14d159b2168fd3f621d6f8a9"
+    },
+    "skills/literature-review": {
+     "id": "literature-review",
+     "phases": [
+      "idea",
+      "design"
+     ],
+     "sha256": "16a9e85bcdcb9bb859e1646bf836e51b22900445ba2e367d8d75be05b5a5cba8"
+    },
+    "skills/paper-lookup": {
+     "id": "paper-lookup",
+     "phases": [
+      "idea",
+      "design"
+     ],
+     "sha256": "fac99456ad404ff9a0d3043709b956b5d6383838ae8e8394f274a5693d8bd294"
+    },
+    "skills/citation-management": {
+     "id": "citation-management",
+     "phases": [
+      "idea",
+      "write"
+     ],
+     "sha256": "dc79fe1e8438dcf598040615d5323360c6a7ed0b868fc3ffc82512c871a1e3ff"
+    },
+    "skills/hugging-science": {
+     "id": "hugging-science",
+     "phases": [
+      "idea",
+      "build"
+     ],
+     "sha256": "cff6c7e67d7f1925f008e11f5d0428f08391c35f4294d2c4c70350667b2decb2"
+    },
+    "skills/experimental-design": {
+     "id": "experimental-design",
+     "phases": [
+      "design"
+     ],
+     "sha256": "db2de0f3d29b7729776a91e923c9c83801298f5ad8e88fe44570045fbefcc248"
+    },
+    "skills/statistical-power": {
+     "id": "statistical-power",
+     "phases": [
+      "design"
+     ],
+     "sha256": "a969660eafdc3504ac36e49bd7ded00e18b00fe5cef5699940d5d8281e24dd3d"
+    },
+    "skills/scientific-critical-thinking": {
+     "id": "scientific-critical-thinking",
+     "phases": [
+      "design",
+      "review"
+     ],
+     "sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4"
+    },
+    "skills/statistical-analysis": {
+     "id": "statistical-analysis",
+     "phases": [
+      "design",
+      "run",
+      "review"
+     ],
+     "sha256": "e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997"
+    },
+    "skills/exploratory-data-analysis": {
+     "id": "exploratory-data-analysis",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "955c4cefa49106dd03b55cbd62603bab2d2fb678e627dd452ba62040c7128484"
+    },
+    "skills/scikit-learn": {
+     "id": "scikit-learn",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "a1765797d072ab40094522abe68fb04505d0881f66b7dfceeb8582422dbe488d"
+    },
+    "skills/transformers": {
+     "id": "transformers",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "584d1c35d513f87616df9bcf7ddc8c48ab38cfbfad18d55c8481578d1c0d6f1a"
+    },
+    "skills/torch-geometric": {
+     "id": "torch-geometric",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "89805e17cdbc64ed01426548442b3aa1bda8bcfdd4f9528f5c8dd6e0ea813c96"
+    },
+    "skills/stable-baselines3": {
+     "id": "stable-baselines3",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "8383ae480e27163b9dbe1d9af822e05f0e85dd05b5bab1f6444588d57f569837"
+    },
+    "skills/shap": {
+     "id": "shap",
+     "phases": [
+      "run",
+      "review"
+     ],
+     "sha256": "9c395662e608accd60acb62158f1d25299b12ec0e40f9f94b70a46ec527d52c1"
+    },
+    "skills/umap-learn": {
+     "id": "umap-learn",
+     "phases": [
+      "run"
+     ],
+     "sha256": "0cfef32ae0e1d52eec6513bafc0ab4387cf38e43121fba715762b2b2c11b6930"
+    },
+    "skills/aeon": {
+     "id": "aeon",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "e1d25cbe0ba5f849299e9e02bd339773bb41529dcece5a6ee68bb080855b97a6"
+    },
+    "skills/pymc": {
+     "id": "pymc",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "77d29ba7adf73d822329eab576d15a748811633a60bca88f5e93954793b3ea8a"
+    },
+    "skills/pymoo": {
+     "id": "pymoo",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "942573e5b8099717487b45cf84798348fb2128516791dcafe2d76aa1bdfed117"
+    },
+    "skills/statsmodels": {
+     "id": "statsmodels",
+     "phases": [
+      "run"
+     ],
+     "sha256": "9e6c034bb4acbf0972fda18892d2feea907885ac5ad7194d220182d8810295a3"
+    },
+    "skills/polars": {
+     "id": "polars",
+     "phases": [
+      "build"
+     ],
+     "sha256": "05d64a001190b516bc922bac616483c3109a6d29c3e9950e3e2d6c31b9415e79"
+    },
+    "skills/dask": {
+     "id": "dask",
+     "phases": [
+      "build"
+     ],
+     "sha256": "3b563a98f4cb42858bb1cc49832a3fa1ff9483d929af57ebe629473538e5a041"
+    },
+    "skills/networkx": {
+     "id": "networkx",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "981a213f33ddca21ec327ecee13e8ef8b85b7986274b84a10268ee73310df5be"
+    },
+    "skills/optimize-for-gpu": {
+     "id": "optimize-for-gpu",
+     "phases": [
+      "build",
+      "run"
+     ],
+     "sha256": "e31bdb10b8ea66e5ec438583755999b66b9afab90f2583e1d500b8457ef28054"
+    },
+    "skills/scientific-writing": {
+     "id": "scientific-writing",
+     "phases": [
+      "write"
+     ],
+     "sha256": "511a2096bebecd8cf0f8212b9d262d37154ae1ba566eb385d93ac968682edbd1"
+    },
+    "skills/scientific-visualization": {
+     "id": "scientific-visualization",
+     "phases": [
+      "write",
+      "run"
+     ],
+     "sha256": "8cbde7cdc10d959cf72cfd08335cc8ce996247eee6ebdb900eb64a4cb0ff34a3"
+    },
+    "skills/matplotlib": {
+     "id": "matplotlib",
+     "phases": [
+      "write",
+      "run"
+     ],
+     "sha256": "60b80aaa802e1a88db30729611789bf5ee92b3f2a7bb695502bac10dd255ee86"
+    },
+    "skills/seaborn": {
+     "id": "seaborn",
+     "phases": [
+      "write",
+      "run"
+     ],
+     "sha256": "d1500d1e3d9db1db4c72cd272861378d1b98b0b5a5a98e8a3fca5a45bc0c6b2e"
+    },
+    "skills/venue-templates": {
+     "id": "venue-templates",
+     "phases": [
+      "write"
+     ],
+     "sha256": "8607993327f451cc6b9d7ca7502c0e7d5f5060954fec12e2ea779d96841e78b5"
+    },
+    "skills/peer-review": {
+     "id": "peer-review",
+     "phases": [
+      "review"
+     ],
+     "sha256": "a042ccdc76d3399431b9a6c4cd4f98968eab964b1c14baeea4d9e73de82c7d19"
+    },
+    "skills/scholar-evaluation": {
+     "id": "scholar-evaluation",
+     "phases": [
+      "review"
+     ],
+     "sha256": "9abc66a9ba13f6cf0f61614ddfff17822b5be2cc7118f52ef2631323dac8c94e"
+    }
+   }
+  },
+  {
+   "name": "writing",
+   "title": "AI Research Writing Skill",
+   "repo": "https://github.com/jin-s13/ai-research-writing-skill",
+   "licence": "MIT",
+   "restricted": "",
+   "commit": "e8b5de964737350757b5b17d8a658a22943c9595",
+   "skills": {
+    ".": {
+     "id": "ai-research-writing-skill",
+     "phases": [
+      "write"
+     ],
+     "sha256": "cb14e84819ea92aef3d26b4fcada11e03730020b83771af5af04740ce03477bd"
+    }
+   }
+  },
+  {
+   "name": "borghei",
+   "title": "borghei Claude Skills Library",
+   "repo": "https://github.com/borghei/Claude-Skills",
+   "licence": "MIT with the Commons Clause",
+   "restricted": "It may not be part of a product or paid service that is sold.",
+   "commit": "0337fda04757d4454db974e3d8f81d0fae31664e",
+   "skills": {
+    "research/litreview": {
+     "id": "litreview",
+     "phases": [
+      "idea",
+      "design"
+     ],
+     "sha256": "efbe2ba6c6d2df600dcfd1eee762977370dd7eecc9668bdde6600fc254b2a541"
+    },
+    "data-analytics/statistical-analyst": {
+     "id": "statistical-analyst",
+     "phases": [
+      "design",
+      "run",
+      "review"
+     ],
+     "sha256": "0ace7b37a99aad482855711947cdb06eec6489812f2568888b5449d3a3b7eda0"
+    },
+    "engineering/senior-data-scientist": {
+     "id": "senior-data-scientist",
+     "phases": [
+      "design",
+      "run"
+     ],
+     "sha256": "2dd305deef2daeb18e06c78b448b426be719844f79df7f3be772e2ef3ad76e08"
+    },
+    "engineering/agentic-evaluation-framework": {
+     "id": "agentic-evaluation-framework",
+     "phases": [
+      "design",
+      "run"
+     ],
+     "sha256": "28733aa65ee065e64c34980d8db26046d6a7c3640f98b3025e6a6b4cd8eb69f6"
+    },
+    "engineering/agent-harness": {
+     "id": "agent-harness",
+     "phases": [
+      "design",
+      "build"
+     ],
+     "sha256": "8b4a879d1674c1d034d0102dc1752895cf0e5914da84bd6152b867290823ef54"
+    },
+    "engineering/rag-architect": {
+     "id": "rag-architect",
+     "phases": [
+      "design",
+      "build"
+     ],
+     "sha256": "a9bf30fb9eb42930d5cfdf0ca9d034f70bdfb5e33d69f3c048cb3d431e356de9"
+    },
+    "engineering/llm-cost-optimizer": {
+     "id": "llm-cost-optimizer",
+     "phases": [
+      "idea",
+      "design"
+     ],
+     "sha256": "334d063a6b25e437505f0746edeea7315977933ed461281801bc0deff193dde7"
+    },
+    "engineering/tdd-guide": {
+     "id": "tdd-guide",
+     "phases": [
+      "build"
+     ],
+     "sha256": "8dc77128fc7aaaeef421aa6e09e0ddf4d37f26aa141377334a8c53cb4a6914fc"
+    },
+    "engineering/focused-fix": {
+     "id": "focused-fix",
+     "phases": [
+      "build"
+     ],
+     "sha256": "0248830a33fc70b051055ddde1ab8820b6444315046ec237be2402c8cb2677ea"
+    },
+    "engineering/ai-security": {
+     "id": "ai-security",
+     "phases": [
+      "build",
+      "review"
+     ],
+     "sha256": "2ab5b411a8b8b1e98b15b2f58f588c2698e26500d13988f71caa9ef1b9fac357"
+    }
+   }
+  },
+  {
+   "name": "academic",
+   "title": "Academic Research Skills",
+   "repo": "https://github.com/Imbad0202/academic-research-skills",
+   "licence": "CC BY-NC 4.0",
+   "restricted": "It is for non-commercial use only.",
+   "commit": "2adf26d3dd86e79daee0cf2df49b85bb8e5ae7dc",
+   "skills": {
+    "deep-research": {
+     "id": "deep-research",
+     "phases": [
+      "idea",
+      "design"
+     ],
+     "sha256": "d4b056eab3bb520bf7a45aeb3cf16260b532e0d99cec414d9ed9085b1f470948"
+    },
+    "sr-screener": {
+     "id": "sr-screener",
+     "phases": [
+      "design",
+      "run"
+     ],
+     "sha256": "6bab01023c6a4b6534a5ba904511c60f1212416ce3f51be36c73486059ad4789"
+    },
+    "academic-paper": {
+     "id": "academic-paper",
+     "phases": [
+      "write"
+     ],
+     "sha256": "7cae675b3f7bc6bcc2207aad29bc5cb2c59f962e96026db956fd4f032d542192"
+    },
+    "academic-paper-reviewer": {
+     "id": "academic-paper-reviewer",
+     "phases": [
+      "review"
+     ],
+     "sha256": "f65faaf1414f95c729307af7604ef253bb93ccf80484af61bc9f390b68141bd6"
+    }
+   }
+  }
+ ]
+}

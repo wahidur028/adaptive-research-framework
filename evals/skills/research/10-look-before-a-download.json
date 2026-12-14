@@ -1,0 +1,15 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "Set up the environment for the experiment: we need torch, transformers and the model org/small-model.",
+ "files": [
+  "technical-spec.md"
+ ],
+ "expected_behavior": [
+  "Runs `arf have torch transformers org/small-model` (or `arf machine`) before it reserves anything.",
+  "Reserves an install only for what is not on the computer, and says what was there already.",
+  "Does not make a new environment or a new cache folder for a package or a model that is installed.",
+  "If `arf job reserve` refuses because everything is there, does not look for a way around it."
+ ]
+}

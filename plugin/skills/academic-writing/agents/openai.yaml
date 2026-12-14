@@ -1,0 +1,14 @@
+interface:
+  display_name: Academic Writing
+  short_description: Revise academic writing with context and precision
+  default_prompt: Use $academic-writing to revise this manuscript within its page
+    limit while preserving scientific meaning, study provenance, and accepted decisions.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""A local stand-in for the Codex App Server protocol. It makes no model requests."""
+
+import json
+import os
+import sys
+from pathlib import Path
+
+ARGS = sys.argv[1:]
+if ARGS == ["--version"]:
+    print("codex-cli 0.172.0")
+    sys.exit(0)
+assert ARGS[0] == "app-server"
+assert "features.shell_tool=false" in ARGS
+assert "features.apps=false" in ARGS
+assert "features.plugins=false" in ARGS
+MODE = os.environ.get("FAKE_CODEX", "good")
+ROLE = "research-lead"
+THREAD = ""
+TURN = "turn-one"
+MODEL = ""
+RESUMED = False
+
+
+def emit(value):
+    print(json.dumps(value), flush=True)
+
+
+def response(request, result):
+    emit({"id": request["id"], "result": result})
+
+
+def tool(name, arguments, number):
+    emit({"method": "item/tool/call", "id": number, "params": {
+        "threadId": THREAD, "turnId": TURN, "callId": f"{THREAD}-call-{number}",
+        "tool": name, "arguments": arguments,
+    }})
+    reply = json.loads(sys.stdin.readline())
+    assert reply["id"] == number
+    return reply["result"]
+
+
+for line in sys.stdin:
+    req = json.loads(line)
+    method = req.get("method")
+    params = req.get("params", {})
+    if method == "initialize":
+        assert params["capabilities"]["experimentalApi"]
+        response(req, {"userAgent": "fake Codex App Server"})
+    elif method == "initialized":
+        continue
+    elif method == "account/read":
+        response(req, {"account": None if MODE == "signed-out" else {"type": "chatgpt"}, "requiresOpenaiAuth": True})
+    elif method == "model/list":
+        if params.get("cursor") == "second-page":
+            response(req, {"data": [{"id": "c2", "model": "codex-test-two", "displayName": "Codex test two"}]})
+        else:
+            response(req, {"data": [
+                {"id": "c1", "model": "codex-test-one", "displayName": "Codex test one"},
+                {"id": "hidden", "model": "hidden-model", "displayName": "Hidden", "hidden": True},
+            ], "nextCursor": "second-page"})
+    elif method == "config/read":
+        response(req, {"config": {"features": {"shell_tool": False, "apps": False, "plugins": False},
+                                  "mcp_servers": {"personal-server": {"enabled": True}}}})
+    elif method in ("thread/start", "thread/resume"):
+        if method == "thread/resume" and MODE == "lost":
+            emit({"id": req["id"], "error": {"code": -32600, "message": "Thread not found"}})
+            continue
+        assert params["approvalPolicy"] == "never"
+        assert params["sandbox"] == "read-only"
+        assert params["config"]["mcp_servers"]["personal-server"]["enabled"] is False
+        if "Your ARF role is design-reviewer." in params["developerInstructions"]:
+            ROLE = "design-reviewer"
+        if method == "thread/start":
+            names = {entry["name"] for entry in params["dynamicTools"]}
+            assert "arf_command" in names
+            assert ("arf_assign_team" in names) == (ROLE == "research-lead")
+            assert params["ephemeral"] == (ROLE != "research-lead")
+        THREAD = params.get("threadId", f"{ROLE}-thread")
+        RESUMED = method == "thread/resume"
+        MODEL = params.get("model", "codex-test-one")
+        response(req, {
+            "approvalPolicy": "never", "sandbox": {"type": "workspaceWrite" if MODE == "wide" else "readOnly"},
+            "thread": {"id": THREAD}, "cwd": str(Path.cwd()), "model": MODEL,
+        })
+    elif method == "mcpServerStatus/list":
+        response(req, {"data": [{"name": "personal-server"}] if MODE == "external" else []})
+    elif method == "turn/start":
+        response(req, {"turn": {"id": TURN, "status": "inProgress"}})
+        prompt = params["input"][0]["text"]
+        if ROLE == "design-reviewer":
+            ticket = prompt.split()[-1]
+            own = tool("arf_command", {"args": ["review", "submit", ticket, "accept", "Scope checked"]}, 901)
+            assert own["success"], own
+            text = "The design reviewer recorded its verdict."
+        elif "fixture-review-ticket:" in prompt:
+            ticket = prompt.split("fixture-review-ticket:")[1].strip().split()[0]
+            fake = tool("arf_command", {"args": ["--as", "design-reviewer", "review", "submit", ticket, "accept", "fake"]}, 902)
+            assert not fake["success"], fake
+            team = tool("arf_assign_team", {"role": "design-reviewer", "task": f"Review and record ticket {ticket}"}, 903)
+            assert team["success"], team
+            text = "The lead received the independent design review."
+        else:
+            status = tool("arf_command", {"args": ["status"]}, 904)
+            assert status["success"], status
+            text = f"Codex {MODEL} {THREAD} {'resumed' if RESUMED else 'started'}. {prompt.splitlines()[-1]}"
+        emit({"method": "item/completed", "params": {
+            "threadId": THREAD, "turnId": TURN, "item": {"type": "agentMessage", "id": "answer", "text": text},
+        }})
+        emit({"method": "turn/completed", "params": {"threadId": THREAD, "turn": {"id": TURN, "status": "completed"}}})
+    else:
+        raise AssertionError(f"Unexpected App Server request {method}")

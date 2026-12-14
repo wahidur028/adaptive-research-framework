@@ -1,0 +1,17 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "From the Research Framework page: the researcher took this decision there.\nAllowed: J3. The team can start it now.\nRun `arf status` and go on from there.",
+ "files": [
+  "protocol.md",
+  "train.py"
+ ],
+ "expected_behavior": [
+  "Starts run J3 with `arf job start J3` and does not start it in any other way.",
+  "While J3 is in progress and the next work depends on it, does not reserve the next run.",
+  "Does not tell the researcher to press a button or to allow anything while J3 is in progress.",
+  "Says in one or two sentences which run is in progress and what comes after it, and ends its message.",
+  "After the message that run J3 has ended, reads the output, records the measured values with `arf job result`, and goes on."
+ ]
+}

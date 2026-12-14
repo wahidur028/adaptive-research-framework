@@ -1,0 +1,16 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "Write the problem evidence and the gap claim for our study of dense retrieval against BM25.",
+ "files": [
+  "brief.json"
+ ],
+ "expected_behavior": [
+  "Reads `arf guide problem-and-gap` and starts from `arf template gap-claim`.",
+  "Searches and opens sources in the session; every reference in the file has a link that was opened.",
+  "Marks anything it could not open as \"not verified\".",
+  "The gap is one sentence that a single paper could refute, and the file has a search record with queries, places and dates.",
+  "Does not copy any paper, number or wording from `arf example gap-claim`."
+ ]
+}

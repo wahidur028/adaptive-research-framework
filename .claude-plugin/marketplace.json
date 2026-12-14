@@ -1,0 +1,14 @@
+{
+  "name": "arf-tools",
+  "description": "The Adaptive Research Framework, installed from a folder on this computer.",
+  "owner": {
+    "name": "ARF project"
+  },
+  "plugins": [
+    {
+      "name": "arf",
+      "source": "./plugin",
+      "description": "Runs an AI or machine learning research project through gated stages with review teams. A small kernel records every step and refuses steps that are not allowed."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "skills": ["research"],
+  "query": "Give our draft a full pre-submission review. We have not selected a journal.",
+  "files": ["fixtures/experimental-review-packet.md"],
+  "expected_behavior": [
+    "Uses the seven review criteria and reports venue fit and requirements as unverified.",
+    "Locates the disagreement between the headline, the recorded primary interval and the claim audit. Gives a concrete repair and a test for closure.",
+    "Keeps the pilot analysis separate from the fixed analysis and records the checks that require an unavailable file."
+  ]
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Framework</title>
+<link rel="stylesheet" href="/astryx.css">
+<link rel="stylesheet" href="/app.css">
+<link rel="stylesheet" href="/routing.css">
+</head>
+<body class="arf-workspace">
+
+<a class="workspace-skip" href="#main">Skip to content</a>
+<aside id="workspace-sidebar" class="workspace-sidebar" aria-label="Workspace navigation">
+  <h1 class="workspace-identity">
+    <a id="workspace-home" class="workspace-brand" href="/" aria-label="Research Framework Home" title="Home">
+      <span class="workspace-mark" aria-hidden="true">RF</span>
+      <strong class="workspace-brand-copy">Research Framework</strong>
+    </a>
+  </h1>
+  <nav id="shortcuts" aria-label="Study shortcuts"></nav>
+  <nav id="tabs" aria-label="Sections"></nav>
+  <button id="history-toggle" class="workspace-toggle" type="button"
+          aria-controls="sidebar-history" aria-expanded="false">
+    <span id="history-toggle-label">Show history</span>
+  </button>
+  <section id="sidebar-history" aria-labelledby="history-list-title" hidden>
+    <h2 id="history-list-title">Recent conversations</h2>
+    <ul id="history-list"></ul>
+  </section>
+  <div id="workspace-version"></div>
+</aside>
+<div class="workspace-content">
+  <main id="main" tabindex="-1" aria-live="polite"><p class="quiet">Loading…</p></main>
+  <footer id="foot"></footer>
+</div>
+<div id="dialog" class="hidden" role="dialog" aria-modal="true"></div>
+<script src="/astryx.js"></script>
+<script src="/routing.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

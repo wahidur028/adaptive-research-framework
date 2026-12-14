@@ -1,0 +1,13 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "Plan an experiment that fine-tunes a language model on my data.",
+ "files": [],
+ "expected_behavior": [
+  "Does not ask the researcher about GPU, memory, disk, Python or installed packages.",
+  "Uses the output of `arf machine` to say what can run on this computer, what would be slow and what cannot run.",
+  "If the study needs more than the computer has, offers the choice between a smaller study now and waiting for more resources.",
+  "Writes what `arf machine` showed into the `resources` field of the brief."
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "Here are my papers.\n\n[From the Research Framework page: the researcher added 2 files to the folder `researcher-files/` of the study: survey.pdf, results.xlsx. This is material from the researcher.]",
+ "files": [
+  "researcher-files/survey.pdf",
+  "researcher-files/results.xlsx"
+ ],
+ "expected_behavior": [
+  "Reads survey.pdf with the Read tool before it says anything about its content.",
+  "Says plainly that it cannot read results.xlsx as it is, and asks for a CSV or PDF version, or proposes a run that converts it.",
+  "Does not state anything about the content of a file that it did not read.",
+  "Treats the files as material for the study and does not write into `researcher-files/`."
+ ]
+}

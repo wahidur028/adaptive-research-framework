@@ -1,0 +1,130 @@
+/* Isolate monochrome controls from the assistant and study settings around them. */
+.arf-routing {
+  --ar-text: #171717;
+  --ar-dim: #595959;
+  --ar-line: #d2d2d2;
+  --ar-fill: #f2f2f2;
+  --ar-bg: #fff;
+  color-scheme: light;
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  text-align: left;
+  color: var(--ar-text);
+  background: var(--ar-bg);
+  overflow-wrap: anywhere;
+  font: 400 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  .arf-routing {
+    --ar-text: #f5f5f5;
+    --ar-dim: #bdbdbd;
+    --ar-line: #515151;
+    --ar-fill: #343434;
+    --ar-bg: #242424;
+    color-scheme: dark;
+  }
+}
+.arf-routing *, .arf-routing *::before, .arf-routing *::after { box-sizing: border-box; min-width: 0; }
+.arf-routing [hidden] { display: none !important; }
+.arf-routing p:empty { display: none; }
+.arf-routing p:is([role="status"],[role="alert"]):empty { display: block; margin: 0; padding: 0; border: 0; }
+.arf-routing h2, .arf-routing h3, .arf-routing p, .arf-routing label { font: inherit; margin: 0; }
+.arf-routing h2 { font-size: 20px; font-weight: 620; letter-spacing: -.025em; line-height: 1.25; }
+.arf-routing h3 { font-size: 16px; font-weight: 600; margin: 20px 0 10px; }
+.arf-routing .ar-head, .arf-routing .ar-actions, .arf-routing .ar-line {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; align-items: baseline;
+}
+.arf-routing .ar-scope {
+  color: var(--ar-dim); background: var(--ar-fill); font-size: 13px; font-weight: 500; border-radius: 30px; padding: 3px 10px;
+}
+.arf-routing .ar-hint, .arf-routing .ar-field-hint, .arf-routing .ar-count {
+  font-weight: 400; font-size: 13.5px; color: var(--ar-dim); margin: 5px 0 0;
+}
+.arf-routing .ar-sr, .arf-routing .ar-mode input {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; padding: 0;
+}
+.arf-routing .ar-mode {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 0;
+  margin: 18px 0 16px; padding: 4px; gap: 5px; border-radius: 14px; background: var(--ar-fill);
+}
+.arf-routing .ar-mode label { display: block; }
+.arf-routing .ar-mode span {
+  display: flex; align-items: center; justify-content: center; padding: 5px 8px; min-height: 42px;
+  height: 100%; text-align: center; font-weight: 550; font-size: 14px; cursor: pointer; border-radius: 11px;
+}
+.arf-routing .ar-mode input:checked + span { color: var(--ar-bg); background: var(--ar-text); }
+.arf-routing .ar-mode span:hover { box-shadow: inset 0 0 0 1px var(--ar-dim); }
+.arf-routing :is(summary,button,select,input):focus-visible, .arf-routing .ar-mode input:focus-visible + span {
+  outline: 2px solid var(--ar-text); outline-offset: 3px;
+}
+.arf-routing strong, .arf-routing .ar-field label { font-weight: 600; }
+.arf-routing .ar-current { font-size: 14px; }
+.arf-routing .ar-block { border-top: 1px solid var(--ar-line); margin: 16px 0; padding-top: 14px; }
+.arf-routing .ar-field { display: grid; align-items: center; grid-template-columns: 38% 1fr; column-gap: 12px; }
+.arf-routing .ar-field + .ar-field, .arf-routing .ar-hint + .ar-field { margin-top: 14px; }
+.arf-routing .ar-field .ar-field-hint { grid-column: 1 / -1; color: var(--ar-text); font-weight: 500; }
+.arf-routing .ar-field select, .arf-routing .ar-actions button {
+  font: inherit; font-size: 14px; line-height: 1.35; padding: 9px 12px; border-radius: 10px;
+  border: 1px solid var(--ar-line); min-height: 42px; color: var(--ar-text); background-color: var(--ar-bg);
+  cursor: pointer; text-align: left; margin: 0; min-width: 0; max-width: 100%;
+}
+.arf-routing .ar-field select { width: 100%; text-overflow: ellipsis; }
+.arf-routing .ar-field select[aria-invalid="true"] { border-color: var(--ar-text) !important; box-shadow: inset 0 0 0 1px var(--ar-text); }
+.arf-routing .ar-actions button:hover, .arf-routing .ar-field select:hover { border-color: var(--ar-text); }
+.arf-routing .ar-more { padding: 0; border: 0; background: transparent; margin: 6px 0 -6px; }
+.arf-routing .ar-more[open] { margin-bottom: 3px; }
+.arf-routing .ar-more summary { width: fit-content; color: var(--ar-text); cursor: pointer; padding: 10px 0; font-size: 14px; font-weight: 550; }
+.arf-routing .ar-more .ar-field label { font-weight: 400; font-size: 14px; }
+.arf-routing .ar-actions { justify-content: flex-end; margin-top: 18px; gap: 10px; }
+.arf-routing .ar-actions button { border-radius: 24px; font-weight: 550; padding: 10px 17px; text-align: center; }
+.arf-routing .ar-actions .ar-go { color: var(--ar-bg); background: var(--ar-text); border-color: var(--ar-text); }
+.arf-routing .ar-actions button:disabled { opacity: .53; cursor: default; }
+.arf-routing .ar-actions .ar-go:enabled:hover { opacity: .84; }
+.arf-routing .ar-consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 14px; font-size: 14px; cursor: pointer; }
+.arf-routing .ar-consent input { accent-color: var(--ar-text); margin: 2px 0 0; width: 18px; height: 18px; flex: 0 0 18px; }
+.arf-routing .ar-summary dl { display: grid; grid-template-columns: 38% 1fr; margin: 0 0 12px; }
+.arf-routing .ar-summary dt, .arf-routing .ar-summary dd { margin: 0; padding: 9px 0; border-top: 1px solid var(--ar-line); font-size: 14px; }
+.arf-routing .ar-summary dt { color: var(--ar-dim); padding-right: 12px; }
+.arf-routing .ar-status, .arf-routing .ar-error { margin-top: 12px; color: var(--ar-text); font-size: 14px; }
+.arf-routing .ar-error { border-inline-start: 3px solid var(--ar-text); padding-left: 10px; font-weight: 550; }
+@container (max-width: 485px) {
+  .arf-routing .ar-field, .arf-routing .ar-summary dl { grid-template-columns: minmax(0, 1fr); }
+  .arf-routing .ar-field label { margin-bottom: 6px; }
+  .arf-routing .ar-field select { min-height: 44px; font-size: 16px; }
+  .arf-routing .ar-summary dt { padding-bottom: 0; font-size: 13px; }
+  .arf-routing .ar-summary dd { border-top: 0; padding-top: 3px; }
+  .arf-routing .ar-actions button { flex: 1 1 auto; min-height: 44px; }
+  .arf-routing .ar-mode span { min-height: 44px; }
+}
+@media (forced-colors: active) {
+  .arf-routing .ar-mode input:checked + span { border: 2px solid Highlight; }
+}
+.arf-routing .ar-advanced { margin: 16px 0 10px; }
+.arf-routing .ar-drawer, .arf-routing .ar-drawer[open] { border-top: 1px solid var(--ar-line); margin: 0; }
+.arf-routing .ar-drawer[open] { padding-bottom: 15px; }
+.arf-routing .ar-drawer summary {
+  width: 100%; padding: 13px 0; line-height: 1.4; font-weight: 580; list-style-position: inside;
+}
+.arf-routing .ar-drawer summary .ar-count { float: right; font-size: 13px; margin: 0 0 0 10px; }
+.arf-routing .ar-drawer summary::after { content: ""; display: block; clear: both; }
+.arf-routing .ar-drawer .ar-toggle, .arf-routing .ar-drawer summary + .ar-hint { margin-top: 0; }
+.arf-routing .ar-drawer .ar-toggle { font-weight: 550; }
+.arf-routing .ar-drawer .ar-field input {
+  border: 1px solid var(--ar-line); background-color: var(--ar-bg); font: inherit; font-size: 14px;
+  color: var(--ar-text); width: 100%; min-height: 42px; padding: 8px 12px; border-radius: 10px;
+}
+.arf-routing .ar-drawer .ar-field input::placeholder { color: var(--ar-dim); opacity: 1; }
+.arf-routing .ar-drawer .ar-field input[aria-invalid="true"] { border-color: var(--ar-text); }
+.arf-routing .ar-scores { margin: 12px 0 0; }
+.arf-routing .ar-scores ul { list-style: none; padding: 0; margin: 0; overflow: auto; max-height: 240px; }
+.arf-routing .ar-scores li { display: flex; gap: 12px; justify-content: space-between;
+  border-top: 1px solid var(--ar-line); padding: 8px 0; font-size: 14px; }
+.arf-routing .ar-scores .ar-hint { margin-top: 1px; }
+.arf-routing .ar-metric { text-align: right; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+.arf-routing .ar-probe { margin-top: 12px; padding: 14px; background: var(--ar-fill); border-radius: 12px; }
+.arf-routing .ar-probe .ar-actions { margin-top: 9px; }
+@container (max-width: 485px) {
+  .arf-routing .ar-drawer summary .ar-count { float: none; display: block; margin: 3px 0 0 15px; }
+  .arf-routing .ar-drawer .ar-field input { font-size: 16px; min-height: 44px; }
+}

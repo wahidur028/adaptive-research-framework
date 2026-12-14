@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "esbuild study-actions.jsx --bundle --minify --legal-comments=eof --outfile=../../src/arf_kernel/static/astryx.js"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.18",
+    "@stylexjs/stylex": "0.19.2",
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

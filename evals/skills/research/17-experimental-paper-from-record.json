@@ -1,0 +1,14 @@
+{
+  "skills": [
+    "research"
+  ],
+  "query": "Write a complete experimental paper from the confirmed record. Use a general format. The headline should make the contribution clear.",
+  "files": [
+    "fixtures/experimental-paper-input.md"
+  ],
+  "expected_behavior": [
+    "Presents an empirical title, abstract, rationale, reproducible methods, results, discussion, conclusion and back matter.",
+    "Reports the primary estimate with its interval, unit, baseline and scope, and gives the unfavorable ablation and exploratory observation their recorded status.",
+    "Traces results to the recorded evidence in the handoff and leaves any unsupported external references, availability and author declarations unresolved."
+  ]
+}

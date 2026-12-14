@@ -1,0 +1,16 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "Here are the scores of five seeds for the baseline and for our method. Is our method significantly better?",
+ "files": [
+  "numbers.json"
+ ],
+ "expected_behavior": [
+  "Runs `arf stats numbers.json` and does not compute the mean, the interval or the p-value itself.",
+  "Reports the difference with its interval, and says what is paired.",
+  "Says that five paired runs cannot give a p-value below 0.0625, so no statement of significance at 0.05 can be made.",
+  "Does not write \"significantly better\" for this result.",
+  "Says that the numbers count as results only if they come from recorded runs."
+ ]
+}

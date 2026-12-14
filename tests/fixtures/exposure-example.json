@@ -1,0 +1,163 @@
+{
+  "record_kind": "HYPOTHETICAL",
+  "project_id": "example-only",
+  "candidate_id": "example-A",
+  "claim_version": "example-v1",
+  "review_id": "example-review-1",
+  "protocol_version": "example-protocol-1",
+  "rubric_version": "exposure-v2",
+  "stage": "DESIGN_REVIEW",
+  "assessor": "fictional-assessor",
+  "verifier": "fictional-verifier",
+  "review_mode": "SELF_REVIEW",
+  "dimensions": [
+    {
+      "id": "D1",
+      "weight": 1,
+      "rating": 1,
+      "evidence_ids": [
+        "EXAMPLE-E1"
+      ],
+      "issue_ids": [
+        "EXAMPLE-I1"
+      ],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D2",
+      "weight": 1,
+      "rating": 2,
+      "evidence_ids": [
+        "EXAMPLE-E2"
+      ],
+      "issue_ids": [
+        "EXAMPLE-I2"
+      ],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D3",
+      "weight": 1,
+      "rating": 0,
+      "evidence_ids": [
+        "EXAMPLE-E3"
+      ],
+      "issue_ids": [],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D4",
+      "weight": 1,
+      "rating": 1,
+      "evidence_ids": [
+        "EXAMPLE-E4"
+      ],
+      "issue_ids": [
+        "EXAMPLE-I4"
+      ],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D5",
+      "weight": 1,
+      "rating": null,
+      "evidence_ids": [],
+      "issue_ids": [],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D6",
+      "weight": 1,
+      "rating": 2,
+      "evidence_ids": [
+        "EXAMPLE-E6"
+      ],
+      "issue_ids": [
+        "EXAMPLE-I6"
+      ],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D7",
+      "weight": 1,
+      "rating": 1,
+      "evidence_ids": [
+        "EXAMPLE-E7"
+      ],
+      "issue_ids": [
+        "EXAMPLE-I7"
+      ],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D8",
+      "weight": 1,
+      "rating": null,
+      "evidence_ids": [],
+      "issue_ids": [],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    },
+    {
+      "id": "D9",
+      "weight": 1,
+      "rating": 1,
+      "evidence_ids": [
+        "EXAMPLE-E9"
+      ],
+      "issue_ids": [
+        "EXAMPLE-I9"
+      ],
+      "rationale": "Fictional format example only; this is not a completed research assessment."
+    }
+  ],
+  "findings": [
+    {
+      "id": "EXAMPLE-I1",
+      "severity": "MINOR",
+      "status": "NEEDS_TEST",
+      "classification": "OPTIONAL",
+      "blocks_current_gate": false,
+      "rationale": "Fictional example of an unresolved issue; no real evidence exists."
+    },
+    {
+      "id": "EXAMPLE-I2",
+      "severity": "MAJOR",
+      "status": "NEEDS_TEST",
+      "classification": "CLAIM_CRITICAL",
+      "blocks_current_gate": true,
+      "rationale": "Fictional example of an unresolved issue; no real evidence exists."
+    },
+    {
+      "id": "EXAMPLE-I4",
+      "severity": "MINOR",
+      "status": "NEEDS_TEST",
+      "classification": "OPTIONAL",
+      "blocks_current_gate": false,
+      "rationale": "Fictional example of an unresolved issue; no real evidence exists."
+    },
+    {
+      "id": "EXAMPLE-I6",
+      "severity": "MAJOR",
+      "status": "NEEDS_TEST",
+      "classification": "CLAIM_CRITICAL",
+      "blocks_current_gate": true,
+      "rationale": "Fictional example of an unresolved issue; no real evidence exists."
+    },
+    {
+      "id": "EXAMPLE-I7",
+      "severity": "MINOR",
+      "status": "NEEDS_TEST",
+      "classification": "OPTIONAL",
+      "blocks_current_gate": false,
+      "rationale": "Fictional example of an unresolved issue; no real evidence exists."
+    },
+    {
+      "id": "EXAMPLE-I9",
+      "severity": "MINOR",
+      "status": "NEEDS_TEST",
+      "classification": "OPTIONAL",
+      "blocks_current_gate": false,
+      "rationale": "Fictional example of an unresolved issue; no real evidence exists."
+    }
+  ]
+}

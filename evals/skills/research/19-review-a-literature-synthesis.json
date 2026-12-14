@@ -1,0 +1,10 @@
+{
+  "skills": ["research"],
+  "query": "Review our literature synthesis before we submit it. Give me the fixes in priority order.",
+  "files": ["fixtures/synthesis-review-packet.md"],
+  "expected_behavior": [
+    "Checks actual search coverage, reading depth and synthesis, with no requirement for experimental run IDs.",
+    "Traces the headline percentage to its original measure and flags the unsupported interpretation with an actionable correction.",
+    "Distinguishes a proposed synthesis contribution from a field-wide novelty claim and marks venue-specific checks as unverified."
+  ]
+}

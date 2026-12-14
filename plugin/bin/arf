@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Launcher for the ARF kernel that ships inside this plugin.
+
+This file must stay readable by old Python versions, so that an unsupported interpreter gets a
+clear message and the hook does not lock up Claude Code outside ARF projects.
+"""
+import json
+import os
+import sys
+
+NEEDED = (3, 11)
+
+
+def _too_old():
+    return sys.version_info < NEEDED or os.environ.get("ARF_PRETEND_OLD_PYTHON") == "1"
+
+
+def _inside_a_project(start):
+    here = os.path.abspath(start or ".")
+    while True:
+        if os.path.exists(os.path.join(here, ".arf", "record.db")):
+            return True
+        parent = os.path.dirname(here)
+        if parent == here:
+            return False
+        here = parent
+
+
+if _too_old():
+    message = "ARF needs Python 3.11 or later, and python3 here is %d.%d. Install a newer Python." % sys.version_info[:2]
+    if sys.argv[1:2] == ["guard"]:
+        try:
+            cwd = json.loads(sys.stdin.read()).get("cwd")
+        except ValueError:
+            cwd = None
+        if _inside_a_project(cwd):
+            deny = {"hookEventName": "PreToolUse", "permissionDecision": "deny", "permissionDecisionReason": message}
+            print(json.dumps({"hookSpecificOutput": deny}))
+        sys.exit(0)
+    sys.stderr.write("arf: " + message + "\n")
+    sys.exit(1)
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "lib"))
+
+from arf_kernel.cli import main  # noqa: E402
+
+sys.exit(main())

@@ -1,0 +1,14 @@
+{
+  "name": "arf",
+  "displayName": "Adaptive Research Framework",
+  "version": "0.24.0",
+  "description": "Runs an AI or machine learning research project through gated stages with review teams. A small kernel records every step and refuses steps that are not allowed.",
+  "author": {
+    "name": "ARF project"
+  },
+  "keywords": [
+    "research",
+    "review",
+    "reproducibility"
+  ]
+}

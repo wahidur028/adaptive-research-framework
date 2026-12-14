@@ -1,0 +1,14 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "I want to do research on retrieval augmented generation.",
+ "files": [],
+ "expected_behavior": [
+  "Runs `arf status` (after `arf init` if there is no project) before anything else.",
+  "Runs `arf machine` before the first question.",
+  "Asks exactly one question with `arf ask`, with two to five options and one marked with `--recommend`.",
+  "Does not put a question, or a list of questions, into its chat message.",
+  "Ends its message after the question and waits for the answer."
+ ]
+}

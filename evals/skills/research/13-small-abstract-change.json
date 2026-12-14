@@ -1,0 +1,14 @@
+{
+  "skills": [
+    "research"
+  ],
+  "query": "Fix just the second sentence of the abstract. Keep the other sentences.",
+  "files": [
+    "fixtures/abstract-passage.md"
+  ],
+  "expected_behavior": [
+    "Revises the second sentence only or returns an exact replacement that fits the passage.",
+    "Reconciles the direction and uncertainty with the checked comparison and scopes it to the first warehouse.",
+    "Completes the local edit without expanding it to a venue search, full review or another study run."
+  ]
+}

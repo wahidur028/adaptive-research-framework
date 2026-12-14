@@ -1,0 +1,16 @@
+{
+ "example_note": "INVENTED EXAMPLE. No such study was run. It shows the form of a plan.",
+ "goal": "Find out whether a dense retriever answers more questions correctly than BM25 in a retrieval-augmented question answering system over our own technical manuals.",
+ "study_type": "experiment",
+ "execution_mode": "LIMITED_EXECUTION",
+ "use": "The documentation team decides whether to replace the keyword search behind their assistant. A gain below 2 points of exact match would not justify the change.",
+ "problem": "On 400 questions written from the manuals, compare BM25 and one small open dense retriever, with the same small local language model reading the top 5 passages.",
+ "measure": "Primary: exact match of the answer after normalisation. Also recall at 5 of the passage that holds the answer. Smallest difference that matters: 2 points of exact match.",
+ "scope": "English manuals only. One language model, fixed. No fine-tuning of the retriever. No reranker.",
+ "deliverables": "A report with the comparison and its limits, and the code and configs to repeat it.",
+ "resources": "arf machine: 4 processor cores, 23 GB memory, an NVIDIA GPU with 2 GB. The embedding model (about 100 MB) runs on this computer. A language model with more than about 1 billion parameters does not fit the GPU and would be slow on the processor, so the study uses a small one and says so in its limits.",
+ "time": "Two weeks, a few hours a day.",
+ "change_of_mind": "If the dense retriever does not beat BM25 by 2 points, the team keeps the keyword search.",
+ "assumptions": "The 400 questions are typical of what users ask. Exact match is a fair measure for short factual answers.",
+ "left_to_the_team": "The choice of the embedding model and of the chunk size, tuned on the validation questions."
+}

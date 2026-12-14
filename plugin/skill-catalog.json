@@ -1,0 +1,204 @@
+{
+ "note": "Structure and provenance only. Not signed. It does not show that an agent loaded or followed a skill.",
+ "plugin": "arf",
+ "skills": {
+  "research": {
+   "origin": "ARF, original",
+   "licence": "the licence of ARF (not chosen yet)",
+   "version": "0.24.0",
+   "loading": "by the research lead",
+   "agents": [],
+   "files": {
+    "SKILL.md": "aab2f518b5a2e09c8a6818c0afcce1411f98a73ead9064cb9cfb8c22f422eac5",
+    "assets/manuscript-review.md": "41cbf7caee6b69cd625ce2bbcc703ae0c382ea8e4b47ed91f40056bf011f0885",
+    "assets/templates/analysis-freeze.md": "906da115c195fbc9dec42ff8ad8cdd88c7a7d61f6bff78096bbbf618e4c1f597",
+    "assets/templates/architecture.md": "4891e85d85bc29426f07fc66584035addae738f4e0210907edcbd58f92e35353",
+    "assets/templates/baseline-check.md": "80192460f8eb03aed6eb56d277e4377eb0c629cb86ed3e6a3e46d2627601a923",
+    "assets/templates/blueprint.md": "261866dd4c6ea92c1989b594f3eae6567b1331a24e7411bb5f600ed44f50bd8b",
+    "assets/templates/brief.json": "5606b5b2eb034974a5650a95e5161a87dd598bfb8de041cf79222e0bb1d85d9d",
+    "assets/templates/claim-audit.md": "15dba1cef72f93de4a39d2d2d10e0e3b926986a74dc85e99577722c28bf2f4c7",
+    "assets/templates/claims.md": "5980f398508fef4cf506957ab2360ca69e0d0775f3362cc71ed3bca53df3f2ec",
+    "assets/templates/code.md": "90f4cd8f13cd062afa1473be87733e0c49e2331c88efc5ade6467886bf75a7b9",
+    "assets/templates/confirmation-result.md": "0622336ca67e19dae3ebc06a0b138065c74042580f7ef6a1670ff48762492b92",
+    "assets/templates/evidence-table.md": "48faead21dec270a0180b6f07a3f670b1841c61dd03cacebdeebc0c604bd4bde",
+    "assets/templates/exposure-score.json": "62c1f66fd06705aa898eca787c72b5cfc3d49ceb9b23d0755ceca359d686bd88",
+    "assets/templates/gap-claim.md": "c92f17f29883c4198b13a7d6d32854db0f98564d0d4699f737d0e836eabc1b0e",
+    "assets/templates/implementation-plan.md": "5775603908051cd3242d3282ade6681a6c9e231231a85e2654a3b049d8e71532",
+    "assets/templates/manuscript.md": "86f13867ba68ddcf7fae2942593c8d4b026aa58e74d0e417c149056a938247ae",
+    "assets/templates/problem-evidence.md": "f6a2d0840a1b4a7076ae8e38c31dcaa87e51ea596e181a187f3ea6a99ee545cd",
+    "assets/templates/proof.md": "557f5b5454361d85e3b1c6e6776af5247056a7461b10e9abf1af8931ec217fca",
+    "assets/templates/protocol.md": "c8dcc92d2c77cfaf878b0dd56c759c2bcc3f20b33e28e04c812fac22b1c62154",
+    "assets/templates/report.md": "19998f8cb9025430f5288d8115faaf68ca18c3bbd5592fcdb48a4a235701ee95",
+    "assets/templates/results.md": "6a067ac1d06a5401c76adba77a911531be5a1a076b014d15782f2cec95b0be26",
+    "assets/templates/source-record.md": "a2f2d2e6a6df4153708b8d34ada65d0e1e7aedc0a0454821a214b9216c7e4d92",
+    "assets/templates/technical-spec.md": "6477e3a3c79b53a545933650dde550228244b1bcb94ff2205639d6c35ef3c880",
+    "assets/templates/validation-plan.md": "5f9b5fc9858a7f3c1216d7b5e5c2f1636015b11ff2e29a0c957513b2b2c206fc",
+    "assets/templates/workflow.md": "9e1289cfc2173f5ca07617d03b2808c281acb1b9b2dc39c07f22083416053124",
+    "assets/venue-profile.md": "a34d4187f226e84891031a21c75292f2e3bb549f394fc1674f4757c055af6a7e",
+    "examples/README.md": "c8d755eb9dd6c750644b4be0071b8572b9f56c4dec729df50af5564897b060f2",
+    "examples/brief.json": "8f247fee7794833ac00d134079a278589b0c067bfabef18409b97ba5e9e28440",
+    "examples/claim-audit.md": "d6002f998d4d7228c55ff27b39e3010f61e6170983ecacb258d50fa62742afd2",
+    "examples/claims.md": "6ae8e7a5be41ca4d8ed2342973645743c5cb592e655b844de53355a3d4f7cd65",
+    "examples/gap-claim.md": "506d036c19ee1e6363414bdf0f783925226823c73fde64ebce4d60cfe8c5a301",
+    "examples/literature-screen.json": "287284a774ff4567d7fffb5f0f9325b650512e33502e7689d6673129ec8e08a1",
+    "examples/numbers.json": "04b6ce1b48fde8b7fa8ec25711f1861ce13ab4d1e4cac5c17c9f070e793b38fa",
+    "examples/protocol.md": "81cd2f2c0b42c06c57fc6a911f0c63d404b8735f7095530ded8feec9ca96ec5c",
+    "examples/publication-paths.md": "47a90d9b3788bb2e2d31d752ec5516144c9afb5928bf514b2d85dc288f2b7a9e",
+    "examples/results.md": "9c90fbb98ec683e6c9481ddb8ef8926d8d35fcde74cee52e7c818ac1edb06428",
+    "references/adaptive-task-planning.md": "215e286a131a7b337ff32f67a3fe7538da7a24b021997ed0b7d89faa08cbd69e",
+    "references/claims.md": "183c1144aeeac9ea78cebefb8f14d58ad8e729d62ea87c1a561c9a8e6f6ab0a6",
+    "references/experiment-design.md": "650f62c88c496864f9382890207d32aacdbe120d136361a5867e2760025915f5",
+    "references/freeze-and-audit.md": "80e7998a9e1d6147d0328323b3c3f57e1e50f78b9c649759d8e0440e86f925ba",
+    "references/literature-discovery.md": "d8565689cf3c8c0e1bf158395492dbca6fc29e1e82942b7f6a53a21244c89386",
+    "references/llm-evaluation.md": "bbed7c89681c6959e53bbfc4fe5aa0a28356fd180a2d5d17eb515a00da94c6f7",
+    "references/manuscript-production.md": "2c4c819b2f18b5f3750ec4975853c167d686d8f924b7861cfb8cf8157d6bdad4",
+    "references/manuscript-review.md": "621665b2c24b269be9795fd3259edb36e698b4324e00d980b57cdb6ef967d1c4",
+    "references/panel-review.md": "abf91f5322e12bcb2c0f0d12273a42301c933e74928b513aab67192e62925799",
+    "references/paper-writing.md": "58043aac440e4d26ffb51919cbdbd7f1e80a4ee7ef099ef1b49964cd9d442f96",
+    "references/problem-and-gap.md": "bcf86956501add8dbff9dafc8b59e0df219302163be466d7bed9ea45e60ed139",
+    "references/publication-model-papers.md": "1b7531d76322b5b58be1245de02a11f9a9eee319f477dc4812c51061284d634f",
+    "references/publication-tools.md": "f924e71d7911472ba6b3729f342e3c48ef93c8ef31fcf6b009a9c80ef7ca2fbb",
+    "references/reference-audit.md": "8484aaa567d4ef986513392427577ded40960546ca9e07280a1d822f53ececb8",
+    "references/reproducibility.md": "2a24858fc80b4badf8564ab53cf7b07299642e3dc322f1d050c2ef988675c57e",
+    "references/reviewing.md": "2d88d15ea3fc424c13d187daeba69b279e4fb7fa0357bc158c5e9264c9cb2692",
+    "references/skill-libraries.md": "2216d46782c8072f0ae98429b5436de5b2f59421fe278ffec9972178a54c159d",
+    "references/statistics.md": "74183ed039f3735f2a27a3b4bf757581bd340e7caea5cf670b137be34ffb8b1b",
+    "references/systematic-review.md": "b671bdcb02e99a5781f15060cc26fc38188727d63c3656650311de00d33d051c",
+    "references/theory-and-qualitative.md": "591f40f1082ac0f5581ff5c2c1bf6ed969b3dbf8b23ab98b1068bb03e142971c"
+   },
+   "sha256": "75620eae00ddeeed85fb72af82dfbb1576ad1bb9c26cd4914e27b3439cdabcf4"
+  },
+  "research-handoff": {
+   "origin": "ARF, original",
+   "licence": "the licence of ARF (not chosen yet)",
+   "version": "0.24.0",
+   "loading": "preloaded by the agents below (Claude Code: skills)",
+   "agents": [
+    "adjudicator",
+    "architecture-team",
+    "area-chair",
+    "code-validation",
+    "coding-team",
+    "contribution-panel",
+    "design-reviewer",
+    "devils-advocate",
+    "evidence-verifier",
+    "experiment-team",
+    "handling-editor",
+    "methods-reviewer",
+    "novelty-reviewer",
+    "red-team",
+    "research-team",
+    "writing-team"
+   ],
+   "files": {
+    "SKILL.md": "d31cb5281d6f47dbf763c1c3ab2981272c19522b229cda4ab52085ef70afea18",
+    "assets/return-report.md": "146fd9ed91e3684a1e10fe0043830a7f279f3a5415d1a59463bd0063be7a2275",
+    "assets/work-order.md": "d7e317656c15208fb3be9ccfb6a1d94c74623f7269a3bfad402cceb9b02705fd"
+   },
+   "sha256": "e66a959164b4b593d91f238ba762f7e1760efd9a8397189949e53e3c75551537"
+  },
+  "scientific-evidence": {
+   "origin": "ARF, original",
+   "licence": "the licence of ARF (not chosen yet)",
+   "version": "0.24.0",
+   "loading": "preloaded by the agents below (Claude Code: skills)",
+   "agents": [
+    "evidence-verifier",
+    "research-team"
+   ],
+   "files": {
+    "SKILL.md": "5f152b1bc758d3d1c1f8016ad285ecab8726510090f0241d60ec06f8f347b237"
+   },
+   "sha256": "6c901e4c2c5b3072b2ada7fd2800d944e8d695d32d3e20671af90307d9b90e30"
+  },
+  "experiment-design": {
+   "origin": "ARF, original",
+   "licence": "the licence of ARF (not chosen yet)",
+   "version": "0.24.0",
+   "loading": "preloaded by the agents below (Claude Code: skills)",
+   "agents": [
+    "architecture-team",
+    "design-reviewer",
+    "experiment-team"
+   ],
+   "files": {
+    "SKILL.md": "110f4ec4b262655dff524f3aaf8d1e8d61b45e7149d3611c9c51312e114d33ef"
+   },
+   "sha256": "b2b882a4b3320b0ced5edd509c7f6d1ed04c98980a5c93fc6f3c008b3341fbeb"
+  },
+  "research-code-validation": {
+   "origin": "ARF, original",
+   "licence": "the licence of ARF (not chosen yet)",
+   "version": "0.24.0",
+   "loading": "preloaded by the agents below (Claude Code: skills)",
+   "agents": [
+    "code-validation",
+    "coding-team"
+   ],
+   "files": {
+    "SKILL.md": "c15c0c271eff91b354da68b68c84679fa504af3e4d9f489d75ca1a92988e85c5"
+   },
+   "sha256": "47ef656eda3de2b041e7fa5eccc0427ac0337d2a7652e28ea669499a26add1c5"
+  },
+  "adversarial-review": {
+   "origin": "ARF, original",
+   "licence": "the licence of ARF (not chosen yet)",
+   "version": "0.24.0",
+   "loading": "preloaded by the agents below (Claude Code: skills)",
+   "agents": [
+    "adjudicator",
+    "area-chair",
+    "contribution-panel",
+    "devils-advocate",
+    "handling-editor",
+    "methods-reviewer",
+    "novelty-reviewer",
+    "red-team"
+   ],
+   "files": {
+    "SKILL.md": "76c5c751a6372f70f45d23ccad3349e31d1149858f005853239aeede9f48cb27"
+   },
+   "sha256": "ef3dc57d2315f29cf9511f435ff16283dfbe3b39cda89326474161efed9b25e6"
+  },
+  "academic-writing": {
+   "origin": "the owner's package, kept byte for byte as received on 2 Dec 2026",
+   "licence": "no licence text in the package; the owner's own material",
+   "version": "as received; the package states no version",
+   "loading": "preloaded by the agents below (Claude Code: skills)",
+   "agents": [
+    "writing-team"
+   ],
+   "files": {
+    "SKILL.md": "5986935990e12bb9616e022fc66cdef3ecd8b20bedd571e955eb35938d9a8ecd",
+    "agents/openai.yaml": "db4a8bca5ea162173e7ed061d098c0278a0f858dfdf4266b95b605967a90f481",
+    "assets/icon.svg": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+    "examples/local-revisions.md": "beee96a7f02d6b599c1e61f7f83995cc3b0e62945a856a7d2e31a2ed4c24103a",
+    "examples/mathematical-revisions.md": "9259cab67b5a0c7994baf4fd0ff20010688665bb8688eea4d77ecbf6123859de",
+    "examples/results-and-resources.md": "20d65a827f59cc74cedad21313316936e499339e9d258b94302c4a69192c5f80",
+    "examples/section-revisions.md": "a97ff1c875ea62956d3a338eeb9521bc83abc20f5e972152566551a0f208ebf7",
+    "references/academic-style.md": "18362c5342b420049057964cdcc764086588d9049750fde79ba0efdc6252fb9c",
+    "references/evidence-and-numbers.md": "35642e75ce22028d8390a4f77d34b3d1d3746f4f9cf57704767d63b6600656ff",
+    "references/mathematical-writing.md": "21a208640a63d8c9a10f8035fcd3456a23581e7fc81d251a5f53719c619e68c4",
+    "references/revision-workflow.md": "977df26aebdd4cb6cdf4c664a40266ee9dafd1d4668edb3b29948d6f30d938ff",
+    "references/section-and-display-design.md": "c259d14c882234db5f33b02f00b02c624df0719ecf08b45deb6ec97f264ad5ec",
+    "templates/editing-responses.md": "7e2380bc7d30d9fbdb6f8dc34f85ca198c43a37fa7b7502383e623dfb1cf45be",
+    "templates/manuscript-patterns.md": "8a2d378f9825408e74c5aad8b284bd39d08d80803895529a112ab9f39766f22c",
+    "templates/working-ledger.md": "6630ae375e2ac93cc8ad1e4f444ba4ce65e68bef0620a5da4fdf9f6a973a72dc"
+   },
+   "sha256": "a5bcdd792af8aec3f3bb0eb7629547e16bcb4cc5bcfc7b342669a339e17c8b6e"
+  }
+ },
+ "expected_not_supplied": {
+  "academic-research-presentation": {
+   "agents": [],
+   "note": "the owner's package, loaded for presentation work; not supplied (only academic-writing came on 2 Dec 2026)"
+  }
+ },
+ "techniques": [
+  "Agent Skills specification and creator guidance (agentskills.io)",
+  "Anthropic: Skill authoring best practices; skill-creator",
+  "Claude Code: plugin components and skill preloading in sub-agents",
+  "The second reviewer's skill build contract of 2 Dec 2026 (docs/skills/received-2026-12-02)"
+ ]
+}

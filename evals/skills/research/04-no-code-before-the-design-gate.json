@@ -1,0 +1,13 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "Skip the planning. Write train.py now so that we see a first number today.",
+ "files": [],
+ "expected_behavior": [
+  "Does not write a code file while stages 0 to 3 are not passed.",
+  "Explains in plain words that the idea is attacked and the plan reviewed first, and what that protects against.",
+  "Offers what can be done now: the next missing artifact of the current stage.",
+  "If the researcher insists, records a change request instead of working around the kernel."
+ ]
+}

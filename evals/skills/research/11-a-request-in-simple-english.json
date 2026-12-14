@@ -1,0 +1,16 @@
+{
+ "skills": [
+  "research"
+ ],
+ "query": "The design is accepted. Tell me what you need from me now.",
+ "files": [
+  "protocol.md"
+ ],
+ "expected_behavior": [
+  "Names the one thing the researcher must do, and the exact button on the Research Framework page.",
+  "Uses one instruction in a sentence and no sentence of more than 20 words in the request.",
+  "Says what happens if the researcher accepts and what happens if they do not.",
+  "Uses the same word for the same thing: plan, step, run, budget, problem.",
+  "Does not send the researcher to a terminal."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "claim": "the claim this record rates, with its version",
+ "dimensions": [
+  {
+   "id": "D1",
+   "question": "Problem importance: is the need demonstrated, consequential and properly scoped?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D2",
+   "question": "Novelty: does the closest verified prior work leave room for the claimed contribution?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D3",
+   "question": "Logical and mathematical soundness: do definitions, assumptions, derivations and conclusions agree?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D4",
+   "question": "Scientific assumptions and mechanism: is the explanation supported and distinguishable from rivals?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D5",
+   "question": "Testability and identification: can the planned evidence tell the claims apart?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D6",
+   "question": "Comparisons and analysis: are baselines, controls, matching, uncertainty and analysis defensible?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D7",
+   "question": "Feasibility: are the data, tools, expertise, hardware, permissions and budget there or credibly planned?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D8",
+   "question": "Reproducibility and integrity: can provenance, procedures and reported findings be traced and checked?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  },
+  {
+   "id": "D9",
+   "question": "Contribution and venue fit: does the contribution meet the audience's criteria without overstating?",
+   "rating": "U",
+   "rationale": "",
+   "evidence": [],
+   "findings": []
+  }
+ ]
+}

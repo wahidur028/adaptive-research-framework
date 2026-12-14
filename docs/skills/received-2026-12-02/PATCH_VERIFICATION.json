@@ -1,0 +1,54 @@
+{
+  "candidate_commit": "c21c32da7f3d2c75dd374bbe20f5a257872d90d4",
+  "baseline_commit": "3f067eabe583d6c15afa611f070a41289cd029d0",
+  "patch": "ARF_0.5.5_Project_Update.patch",
+  "patch_sha256": "2357d618f654e74100a0193233ee7809249a9b08b351cbb2be5697e3fdc193a7",
+  "patch_bytes": 481311,
+  "applied_tree_matches_candidate": true,
+  "tracked_files_compared": 173,
+  "checks": [
+    {
+      "command": [
+        "git",
+        "apply",
+        "--check",
+        "/workspace/scratch/797aa93da1e0/output/arf_skill_upgrade/ARF_0.5.5_Project_Update.patch"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "apply",
+        "/workspace/scratch/797aa93da1e0/output/arf_skill_upgrade/ARF_0.5.5_Project_Update.patch"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/check_local_skills.py"
+      ],
+      "exit_code": 0,
+      "stdout": "passed   local skill catalog, content hashes, links and role bindings\nScope: structural checks only; agent behavior, scientific quality and security are not certified.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/release_check.py",
+        "--static"
+      ],
+      "exit_code": 0,
+      "stdout": "passed   versions, change log, plugin copy, requirements map and local skill catalog agree\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "Patch application and structural validation only; not Claude loading or research-performance evaluation."
+}

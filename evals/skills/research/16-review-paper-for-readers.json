@@ -1,0 +1,14 @@
+{
+  "skills": [
+    "research"
+  ],
+  "query": "Write the complete review article in Markdown for a general research audience. I haven't chosen a venue.",
+  "files": [
+    "fixtures/review-paper-input.md"
+  ],
+  "expected_behavior": [
+    "Uses a title and abstract that match a focused narrative review, with a transparent account of the actual search and reading depth.",
+    "Compares the evidence by theme, distinguishes judge errors from answer-generator outcomes, and limits conclusions to what the evidence supports.",
+    "Uses verified citation status and places internal decisions and the claim map in the project handoff instead of the article body."
+  ]
+}

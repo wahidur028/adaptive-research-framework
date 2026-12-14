@@ -1,0 +1,15 @@
+{
+ "goal": "One sentence: what the researcher wants to find out or build.",
+ "study_type": "experiment",
+ "evidence_policy": "linked-v1",
+ "use": "Who will use the result, and for which decision.",
+ "problem": "The sharper version of the problem that the researcher chose in the interview.",
+ "measure": "How we will know which is better: the primary measure, and the smallest difference that matters.",
+ "scope": "What is in, and what is left out.",
+ "deliverables": "What the researcher gets at the end: for example a report, a paper draft, code.",
+ "resources": "What `arf machine` showed, and what follows from it: what can run here, what would be slow, what cannot run here.",
+ "time": "How much time the researcher wants to give it.",
+ "change_of_mind": "The result that would make the researcher drop or change the idea.",
+ "assumptions": "What is taken as given without being tested.",
+ "left_to_the_team": "The choices that the researcher left to the team."
+}
